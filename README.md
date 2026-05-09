@@ -78,5 +78,3 @@ The Folium map helps in **analyzing the AQI and cancer case data for every state
 ## Results
 The visualizations suggest a positive correlation between worsening air quality and increasing cancer cases in certain regions.
 
-## Author
-[Snehanshu Parida](https://github.com/snehanshuparida)
